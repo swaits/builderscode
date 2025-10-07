@@ -1,0 +1,10 @@
+{{ define "title" }}{{ .Site.Title }}{{ end }}
+
+{{ define "main" }}
+    {{ $latest := index (where .Site.RegularPages "Section" "versions").ByDate.Reverse 0 }}
+    <div class="coc-box">
+        <button class="copy-btn" onclick="copyCoC()">[copy]</button>
+        {{ $latest.Content }}
+    </div>
+    <p class="version-link"><a href="/versions/">Previous versions</a></p>
+{{ end }}

@@ -1,0 +1,9 @@
+{{ define "title" }}{{ .Title }} | {{ .Site.Title }}{{ end }}
+
+{{ define "main" }}
+    <div class="coc-box">
+        <button class="copy-btn" onclick="copyCoC()">[copy]</button>
+        {{ .Content }}
+    </div>
+    <p class="back-link"><a href="/">← Back to latest version</a> | <a href="/versions/">All versions</a></p>
+{{ end }}

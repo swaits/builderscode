@@ -1,0 +1,7 @@
+baseURL = 'https://builderscode.org/'
+languageCode = 'en-us'
+title = "Builder's Code of Conduct"
+disableKinds = ['taxonomy', 'term', 'RSS']
+
+[params]
+  description = "A Code of Conduct for people who build things"

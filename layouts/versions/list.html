@@ -1,0 +1,26 @@
+{{ define "title" }}Versions | {{ .Site.Title }}{{ end }}
+
+{{ define "main" }}
+    <h1>Versions</h1>
+    <p>The homepage always shows the latest version. Previous versions are archived here.</p>
+
+    <h2>Current</h2>
+    <ul>
+        {{ $latest := index .Pages.ByDate.Reverse 0 }}
+        <li><a href="{{ $latest.RelPermalink }}">v{{ $latest.File.BaseFileName }}</a> <span class="current-badge">(current)</span></li>
+    </ul>
+
+    {{ if gt (len .Pages) 1 }}
+    <h2>Archive</h2>
+    <ul>
+        {{ range after 1 .Pages.ByDate.Reverse }}
+        <li><a href="{{ .RelPermalink }}">v{{ .File.BaseFileName }}</a></li>
+        {{ end }}
+    </ul>
+    {{ else }}
+    <h2>Archive</h2>
+    <p>No previous versions yet.</p>
+    {{ end }}
+
+    <p class="back-link"><a href="/">← Back to latest version</a></p>
+{{ end }}
