@@ -4,4 +4,6 @@ title = "Builder's Code of Conduct"
 disableKinds = ['taxonomy', 'term', 'RSS']
 
 [params]
-  description = "A Code of Conduct for people who build things"
+  description = "Simple Code of Conduct for builders, makers, and developers. Focus on technical merit and professional behavior."
+  author = "Stephen Waits"
+  keywords = "code of conduct, open source, developers, technical community, builders, makers, professional conduct"
